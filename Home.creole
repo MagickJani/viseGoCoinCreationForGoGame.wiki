@@ -1,4 +1,4 @@
-_Welcome to the Vise Go Coin Creatio For G oGame wiki!  
+_Welcome to the Vise Go Coin Creatio For Go Game wiki!  
 
 How about porting pharo to 4 core mobiles to compute a solution of my alghoritm for Go game?  
 
